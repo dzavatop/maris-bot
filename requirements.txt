@@ -1,6 +1,5 @@
-aiogram
-fastapi
-uvicorn
-python-dotenv
-httpx
-pydantic
+aiogram==3.28.2
+aiohttp==3.13.5
+httpx==0.28.1
+python-dotenv==1.2.2
+pydantic==2.13.4
